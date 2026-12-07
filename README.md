@@ -1,10 +1,28 @@
-# Portfolio
+# Portfolio Project
 
-A fast, fully static portfolio built with Next.js 16, React 19 and Tailwind CSS 4. It includes a light/dark theme, SEO metadata, a sitemap, social preview cards and a generated favicon.
+A fast, minimal developer portfolio built with Next.js 16, React 19 and Tailwind CSS 4. Every page is static and all the content lives in a single JSON file. Light/dark theme and SEO are built in.
 
-All content and images are dummy placeholders. Replace them with your own.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+  <img alt="Portfolio home page with the hero section, profile image and stats" src="docs/screenshot-light.png">
+</picture>
+
+## Features
+
+- **Fully static.** Every page is pre-rendered at build time, so no server, database or environment variables are needed.
+- **All content in one file.** Edit `src/lib/data.json`. It's type-checked, so a mistake fails the build with an error that names the field.
+- **Light and dark theme.** Follows the visitor's system setting, remembers their choice and doesn't flash on load.
+- **SEO ready.** Per-page metadata, a generated social card and favicon, a sitemap, robots.txt and structured data.
+- **Responsive and accessible.** Mobile menu, keyboard navigation, skip link and reduced-motion support.
+- **Pages:** home, about, a project list with category filters, project case studies (gallery and optional video), and contact with an FAQ.
+
+## Tech stack
+
+Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · React Icons
 
 ## Getting started
+
+Requires Node.js 20.9 or later and pnpm.
 
 ```bash
 pnpm install
@@ -13,9 +31,16 @@ pnpm build      # production build
 pnpm start      # serve the production build
 ```
 
+## Make it yours
+
+1. Replace the dummy content in `src/lib/data.json` with your name, bio, projects and links.
+2. Replace the placeholder images in `public/images/`.
+3. Set `NEXT_PUBLIC_SITE_URL` to your domain when you deploy.
+4. Deploy (see [Deploying](#deploying)).
+
 ## Editing content
 
-All text lives in **`src/lib/data.json`**. Edit it, save, and the dev server reloads. The file is type-checked against `src/types/index.ts`, so a missing or misspelled field fails the build with an error that names it.
+All text lives in **`src/lib/data.json`**. Edit it, save, and the dev server reloads.
 
 | Section        | What it controls                                                                 |
 | -------------- | -------------------------------------------------------------------------------- |
@@ -52,13 +77,13 @@ Put images in `public/images/` and reference them as `/images/...`. Recommended 
 
 To use images hosted elsewhere, allow the host in `images.remotePatterns` in `next.config.ts`.
 
-## Site URL
-
-Set `NEXT_PUBLIC_SITE_URL` (for example `https://your-domain.com`) in your hosting provider's environment variables. It is used for canonical URLs, the sitemap and social cards, and it's the only setting the site needs.
-
 ## Deploying
 
-Deploy anywhere that runs Next.js. On Vercel, import the repository and it works with no extra configuration. To update the site, edit `data.json` (or images), then commit and push. Your host rebuilds the site automatically.
+Deploy anywhere that runs Next.js. On Vercel, import the repository and it works with no extra configuration.
+
+In your hosting provider, set `NEXT_PUBLIC_SITE_URL` (for example `https://your-domain.com`). It's used for canonical URLs, the sitemap and social cards.
+
+To update the live site, edit the content or images, then commit and push. Your host rebuilds the site automatically.
 
 ## Project structure
 
@@ -70,4 +95,5 @@ src/lib/data.json      all site content
 src/lib/site.ts        content helpers and page metadata
 src/types/index.ts     content types
 public/images/         images
+docs/                  README screenshots
 ```
