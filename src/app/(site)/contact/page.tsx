@@ -2,10 +2,9 @@
 
 import type { Metadata } from 'next';
 import type { IconType } from 'react-icons';
-import { LuClock, LuMail, LuMapPin, LuPhone } from 'react-icons/lu';
+import { LuArrowRight, LuCheck, LuClock, LuMail, LuMapPin, LuPhone } from 'react-icons/lu';
 import PageHeader from '@/components/site/PageHeader';
 import SectionHeader from '@/components/site/SectionHeader';
-import ContactForm from '@/components/site/ContactForm';
 import FAQ from '@/components/site/FAQ';
 import SocialLinks from '@/components/site/SocialLinks';
 import { content, pageMetadata } from '@/lib/site';
@@ -19,6 +18,14 @@ export const metadata: Metadata = pageMetadata({
 export default function ContactPage() {
   const { contact, faqs, socialLinks } = content;
 
+  const mailto = `mailto:${contact.email}?subject=${encodeURIComponent('Project inquiry')}`;
+  const checklist = [
+    'What you want to build and why',
+    'Your timeline and any deadlines',
+    'A rough budget range',
+    'Links to designs, docs or examples',
+  ];
+
   const methods: { icon: IconType; label: string; value: string; href?: string }[] = [
     { icon: LuMail, label: 'Email', value: contact.email, href: `mailto:${contact.email}` },
     { icon: LuPhone, label: 'Phone', value: contact.phone, href: `tel:${contact.phone.replace(/\s+/g, '')}` },
@@ -31,7 +38,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="Contact"
         title="Let's build something great together"
-        description="Have a project, a role or an idea? Share a few details and I'll get back to you with next steps."
+        description="Have a project, a role or an idea? Send a short email and I'll get back to you with next steps."
       />
 
       <section className="pb-20 md:pb-28">
@@ -69,11 +76,27 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <div className="reveal card p-6 sm:p-8">
-            <h2 className="text-xl font-semibold tracking-tight">Send a message</h2>
-            <p className="mt-1.5 text-sm text-fg-muted">All fields are required.</p>
-            <div className="mt-8">
-              <ContactForm />
+          <div className="reveal card flex flex-col p-6 sm:p-8">
+            <h2 className="text-xl font-semibold tracking-tight">Start a conversation</h2>
+            <p className="mt-1.5 text-fg-muted">
+              The quickest way to reach me is email. A few details up front help me reply with something useful.
+            </p>
+            <ul className="mt-8 grid gap-3">
+              {checklist.map((item) => (
+                <li key={item} className="flex items-start gap-3">
+                  <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand/15 text-brand-ink">
+                    <LuCheck size={12} aria-hidden />
+                  </span>
+                  <span className="text-fg">{item}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-10 flex flex-col gap-4 border-t border-line pt-8 sm:flex-row sm:items-center sm:justify-between lg:mt-auto">
+              <a href={mailto} className="btn btn-primary">
+                Email me
+                <LuArrowRight size={16} className="arrow" aria-hidden />
+              </a>
+              <p className="text-sm text-fg-subtle">Opens your email app</p>
             </div>
           </div>
         </div>

@@ -1,5 +1,5 @@
 // src/lib/site.ts
-// Server-side access to the CMS content (data.json) plus site-wide helpers.
+// Site content (edit src/lib/data.json) plus site-wide helpers.
 // Import this only from Server Components: client components should receive
 // the slices they need as props so the full JSON never ships to the browser.
 
@@ -7,7 +7,8 @@ import type { Metadata } from 'next';
 import rawData from '@/lib/data.json';
 import type { FullData, Project } from '@/types';
 
-export const content = rawData as unknown as FullData;
+// Typed so a missing or misspelled field in data.json fails the build.
+export const content: FullData = rawData;
 
 export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/$/, '');
 
@@ -15,9 +16,14 @@ export const siteName = content.footer.brand.name || content.hero.name;
 export const siteTagline = content.footer.brand.tagline;
 export const siteDescription = content.footer.brand.description || content.hero.intro;
 
-export { navLinks } from '@/lib/data';
+export const navLinks = [
+  { name: 'Home', href: '/' },
+  { name: 'About', href: '/about' },
+  { name: 'Projects', href: '/projects' },
+  { name: 'Contact', href: '/contact' },
+];
 
-/** "FURQAN ARSHAD" → "Furqan Arshad"; mixed-case names are left alone. */
+/** "ALEX MORGAN" → "Alex Morgan"; mixed-case names are left alone. */
 export function displayName(name: string): string {
   if (name !== name.toUpperCase()) return name;
   return name
@@ -85,26 +91,6 @@ export function getProjects(): Project[] {
 
 export function getProject(slug: string): Project | undefined {
   return content.projects.find((p) => p.slug === slug);
-}
-
-/**
- * Unsplash URLs in the CMS are cropped to 800×600, which looks soft on large or
- * high-density screens. Ask Unsplash for a bigger source at the same aspect
- * ratio; next/image still serves a size that fits the device.
- */
-export function hiRes(src: string, width = 1600): string {
-  try {
-    const url = new URL(src);
-    if (url.hostname !== 'images.unsplash.com') return src;
-    const w = Number(url.searchParams.get('w'));
-    const h = Number(url.searchParams.get('h'));
-    if (w && w >= width) return src;
-    url.searchParams.set('w', String(width));
-    if (w && h) url.searchParams.set('h', String(Math.round((width * h) / w)));
-    return url.toString();
-  } catch {
-    return src;
-  }
 }
 
 /** Extracts a YouTube video id from embed/watch/short URLs. */

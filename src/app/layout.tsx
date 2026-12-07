@@ -23,7 +23,7 @@ const name = displayName(siteName);
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${name} — ${siteTagline}`,
+    default: `${name} - ${siteTagline}`,
     template: `%s · ${name}`,
   },
   description: siteDescription,

@@ -8,7 +8,7 @@ import { FaGithub } from 'react-icons/fa6';
 import { LuArrowLeft, LuArrowRight, LuArrowUpRight } from 'react-icons/lu';
 import VideoEmbed from '@/components/site/VideoEmbed';
 import CallToAction from '@/components/site/CallToAction';
-import { getProject, getProjects, hiRes, pageMetadata, youTubeId } from '@/lib/site';
+import { getProject, getProjects, pageMetadata, youTubeId } from '@/lib/site';
 
 interface ProjectPageProps {
   params: Promise<{ slug: string }>;
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
     description: project.description,
     path: `/projects/${project.slug}`,
     type: 'article',
-    image: { url: hiRes(project.image, 1200), alt: project.title },
+    image: { url: project.image, alt: project.title },
   });
 }
 
@@ -99,7 +99,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 
             <div className="relative mt-12 aspect-[16/9] overflow-hidden rounded-2xl border border-line bg-surface md:mt-16">
               <Image
-                src={hiRes(project.image)}
+                src={project.image}
                 alt={project.title}
                 fill
                 preload
@@ -169,7 +169,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                   className="reveal relative aspect-[4/3] overflow-hidden rounded-2xl border border-line bg-surface"
                 >
                   <Image
-                    src={hiRes(img, 1200)}
+                    src={img}
                     alt={`${project.title}: screenshot ${i + 1}`}
                     fill
                     sizes="(min-width: 640px) 50vw, 100vw"

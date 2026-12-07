@@ -10,7 +10,7 @@
 ────────────────────────────────────────────── */
 @theme {
   /* ===========================
-     SITE PALETTE (public pages)
+     PALETTE
      Dark is the default; the light values live in the base layer below.
   =========================== */
   --color-bg: #09090b;
@@ -67,52 +67,6 @@
     }
   }
 
-  /* ===========================
-     ADMIN PALETTE (legacy tokens used by /admin)
-  =========================== */
-  --color-background: #04052e;
-  --color-background-soft: #0a0a1a;
-  --color-background-surface: #0d0d1f;
-  --color-background-elevated: #0a0a0a;
-  --color-background-card: #161633;
-  --color-background-card-hover: #1a1a3d;
-
-  --color-primary: #7209b7;
-  --color-primary-hover: #8b1ed4;
-  --color-primary-light: #a54af2;
-  --color-secondary: #3a0ca3;
-  --color-secondary-hover: #5530c0;
-  --color-secondary-light: #6d58d8;
-  --color-accent: #f72585;
-  --color-accent-hover: #ff4d9c;
-  --color-info: #4361ee;
-  --color-info-hover: #5d79f5;
-  --color-cyan: #4cc9f0;
-  --color-cyan-hover: #74d7f5;
-
-  --color-white: #ffffff;
-  --color-light: #efd9ce;
-  --color-light-soft: #f7eee8;
-  --color-mint: #c2f8cb;
-
-  --color-heading: #ffffff;
-  --color-text: #efd9ce;
-  --color-text-soft: #dcc8be;
-  --color-muted: #b6b2c8;
-  --color-disabled: #73768f;
-
-  --color-border: rgba(255, 255, 255, 0.08);
-  --color-border-light: rgba(255, 255, 255, 0.16);
-  --color-border-strong: rgba(76, 201, 240, 0.35);
-
-  --color-success: #c2f8cb;
-  --color-danger: #f72585;
-  --color-warning: #ffd166;
-  --color-info-status: #4cc9f0;
-
-  --color-glass: rgba(20, 22, 78, 0.55);
-  --color-glass-heavy: rgba(4, 5, 46, 0.75);
-  --color-glass-border: rgba(255, 255, 255, 0.08);
 }
 
 /* Fonts come from next/font CSS variables set on <html>. */
@@ -142,23 +96,6 @@
     color-scheme: light;
   }
 
-  /* Re-declares the dark palette for areas that stay dark inside a light page (the admin panel). */
-  [data-theme="dark"] {
-    --color-bg: #09090b;
-    --color-surface: #111114;
-    --color-surface-2: #17171b;
-    --color-line: rgb(255 255 255 / 0.08);
-    --color-line-strong: rgb(255 255 255 / 0.15);
-    --color-fg: #ededf0;
-    --color-fg-strong: #ffffff;
-    --color-fg-muted: #a1a1aa;
-    --color-fg-subtle: #8a8a94;
-    --color-brand: #8b7cff;
-    --color-brand-ink: #b8aeff;
-    --color-accent-2: #4cc9f0;
-    --color-ink: #ffffff;
-    color-scheme: dark;
-  }
 
   html {
     color-scheme: dark;
@@ -433,17 +370,5 @@
         animation-range: entry 0% entry 35%;
       }
     }
-  }
-}
-
-/* ──────────────────────────────────────────────
-   ADMIN UTILITIES (kept for /admin)
-────────────────────────────────────────────── */
-@layer utilities {
-  .text-gradient-cyber {
-    background: linear-gradient(135deg, #7209b7, #4361ee, #4cc9f0);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
   }
 }

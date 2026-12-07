@@ -37,7 +37,6 @@ export interface AboutData {
 
 export interface Stat {
   id: number;
-  icon: string;
   label: string;
   value: number;
 }

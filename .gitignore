@@ -1,7 +1,14 @@
 node_modules
 .next
 out
+
 .env
 .env.local
 .env.*.local
 .env.production
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Claude Code local tooling
+.claude/

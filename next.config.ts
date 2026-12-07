@@ -12,12 +12,10 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   images: {
     formats: ['image/avif', 'image/webp'],
-    // Cache optimized images for 30 days (content changes ship as new URLs or redeploys).
+    // Cache optimized images for 30 days.
     minimumCacheTTL: 60 * 60 * 24 * 30,
-    remotePatterns: [
-      { protocol: 'https', hostname: 'images.unsplash.com', pathname: '/**' },
-      { protocol: 'https', hostname: 'res.cloudinary.com', pathname: '/**' },
-    ],
+    // Images live in /public. To use images from another site, allow its host here, e.g.
+    // remotePatterns: [{ protocol: 'https', hostname: 'images.unsplash.com' }],
   },
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }]

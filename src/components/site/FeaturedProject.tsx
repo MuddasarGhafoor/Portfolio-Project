@@ -4,7 +4,6 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { LuArrowRight } from 'react-icons/lu';
 import type { Project } from '@/types';
-import { hiRes } from '@/lib/site';
 
 export default function FeaturedProject({ project }: { project: Project }) {
   return (
@@ -16,7 +15,7 @@ export default function FeaturedProject({ project }: { project: Project }) {
         aria-hidden
       >
         <Image
-          src={hiRes(project.image, 1200)}
+          src={project.image}
           alt=""
           fill
           sizes="(min-width: 1024px) 600px, 100vw"
