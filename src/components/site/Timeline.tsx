@@ -13,7 +13,7 @@ export default function Timeline({ title, icon: Icon, items }: TimelineProps) {
   return (
     <div className="reveal card p-6 sm:p-8">
       <h3 className="flex items-center gap-3 text-lg font-semibold tracking-tight">
-        <span className="grid size-9 place-items-center rounded-lg border border-line bg-white/[0.03] text-brand-ink">
+        <span className="grid size-9 place-items-center rounded-lg border border-line bg-ink/[0.03] text-brand-ink">
           <Icon size={18} aria-hidden />
         </span>
         {title}

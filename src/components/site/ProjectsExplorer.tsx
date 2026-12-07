@@ -30,7 +30,7 @@ export default function ProjectsExplorer({ projects }: { projects: ProjectCardDa
               className={`inline-flex h-9 items-center gap-2 rounded-full border px-4 text-sm transition-colors ${
                 active
                   ? 'border-fg bg-fg text-bg'
-                  : 'border-line bg-white/[0.02] text-fg-muted hover:border-line-strong hover:text-fg'
+                  : 'border-line bg-ink/[0.02] text-fg-muted hover:border-line-strong hover:text-fg'
               }`}
             >
               {name}

@@ -22,7 +22,7 @@ export default function FeaturedProject({ project }: { project: Project }) {
           sizes="(min-width: 1024px) 600px, 100vw"
           className="object-cover transition-transform duration-700 ease-out-expo group-hover:scale-[1.03]"
         />
-        <span className="chip absolute left-4 top-4 border-white/15 bg-bg/70 text-fg backdrop-blur">
+        <span className="chip absolute left-4 top-4 border-ink/15 bg-bg/70 text-fg backdrop-blur">
           Featured
         </span>
       </Link>
@@ -34,7 +34,7 @@ export default function FeaturedProject({ project }: { project: Project }) {
           <span>{project.year}</span>
         </p>
         <h3 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">
-          <Link href={`/projects/${project.slug}`} className="hover:text-white">
+          <Link href={`/projects/${project.slug}`} className="transition-colors hover:text-brand-ink">
             {project.title}
           </Link>
         </h3>

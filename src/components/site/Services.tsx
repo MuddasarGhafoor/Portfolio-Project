@@ -45,7 +45,7 @@ export default function Services({ services }: { services: Service[] }) {
                 className={`grid size-11 place-items-center rounded-xl border ${
                   service.featured
                     ? 'border-brand/30 bg-brand/15 text-brand-ink'
-                    : 'border-line bg-white/[0.03] text-fg'
+                    : 'border-line bg-ink/[0.03] text-fg'
                 }`}
               >
                 <Icon size={20} aria-hidden />

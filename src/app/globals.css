@@ -2,12 +2,16 @@
 
 @import "tailwindcss";
 
+/* `light:` variant for the rare spots a utility needs a light-theme override. */
+@custom-variant light (&:where([data-theme="light"], [data-theme="light"] *));
+
 /* ──────────────────────────────────────────────
    THEME
 ────────────────────────────────────────────── */
 @theme {
   /* ===========================
      SITE PALETTE (public pages)
+     Dark is the default; the light values live in the base layer below.
   =========================== */
   --color-bg: #09090b;
   --color-surface: #111114;
@@ -15,10 +19,14 @@
   --color-line: rgb(255 255 255 / 0.08);
   --color-line-strong: rgb(255 255 255 / 0.15);
   --color-fg: #ededf0;
+  --color-fg-strong: #ffffff;
   --color-fg-muted: #a1a1aa;
   --color-fg-subtle: #8a8a94;
   --color-brand: #8b7cff;
   --color-brand-ink: #b8aeff;
+  --color-accent-2: #4cc9f0;
+  /* Base color for translucent overlays (hover fills, grid lines): white on dark, near-black on light. */
+  --color-ink: #ffffff;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 
@@ -117,6 +125,41 @@
    BASE
 ────────────────────────────────────────────── */
 @layer base {
+  [data-theme="light"] {
+    --color-bg: #fafafa;
+    --color-surface: #ffffff;
+    --color-surface-2: #f4f4f6;
+    --color-line: rgb(9 9 11 / 0.09);
+    --color-line-strong: rgb(9 9 11 / 0.17);
+    --color-fg: #18181b;
+    --color-fg-strong: #000000;
+    --color-fg-muted: #52525b;
+    --color-fg-subtle: #6b6b76;
+    --color-brand: #7c6cf5;
+    --color-brand-ink: #5646d1;
+    --color-accent-2: #0a93be;
+    --color-ink: #09090b;
+    color-scheme: light;
+  }
+
+  /* Re-declares the dark palette for areas that stay dark inside a light page (the admin panel). */
+  [data-theme="dark"] {
+    --color-bg: #09090b;
+    --color-surface: #111114;
+    --color-surface-2: #17171b;
+    --color-line: rgb(255 255 255 / 0.08);
+    --color-line-strong: rgb(255 255 255 / 0.15);
+    --color-fg: #ededf0;
+    --color-fg-strong: #ffffff;
+    --color-fg-muted: #a1a1aa;
+    --color-fg-subtle: #8a8a94;
+    --color-brand: #8b7cff;
+    --color-brand-ink: #b8aeff;
+    --color-accent-2: #4cc9f0;
+    --color-ink: #ffffff;
+    color-scheme: dark;
+  }
+
   html {
     color-scheme: dark;
     scroll-behavior: smooth;
@@ -163,7 +206,12 @@
 
   * {
     scrollbar-width: thin;
-    scrollbar-color: rgb(255 255 255 / 0.18) transparent;
+    scrollbar-color: color-mix(in oklab, var(--color-ink) 18%, transparent) transparent;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0.3s;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -240,6 +288,10 @@
       transform 0.35s var(--ease-out-expo);
   }
 
+  [data-theme="light"] .card {
+    box-shadow: 0 1px 2px rgb(9 9 11 / 0.04);
+  }
+
   .card-interactive:hover {
     border-color: var(--color-line-strong);
     background: var(--color-surface-2);
@@ -292,18 +344,18 @@
     color: var(--color-bg);
 
     &:hover {
-      background: #fff;
+      background: var(--color-fg-strong);
     }
   }
 
   .btn-secondary {
     border: 1px solid var(--color-line-strong);
-    background: rgb(255 255 255 / 0.03);
+    background: color-mix(in oklab, var(--color-ink) 3%, transparent);
     color: var(--color-fg);
 
     &:hover {
-      border-color: rgb(255 255 255 / 0.25);
-      background: rgb(255 255 255 / 0.07);
+      border-color: color-mix(in oklab, var(--color-ink) 25%, transparent);
+      background: color-mix(in oklab, var(--color-ink) 7%, transparent);
     }
   }
 
@@ -314,7 +366,7 @@
     padding: 0.25rem 0.625rem;
     border-radius: 9999px;
     border: 1px solid var(--color-line);
-    background: rgb(255 255 255 / 0.03);
+    background: color-mix(in oklab, var(--color-ink) 3%, transparent);
     font-size: 0.75rem;
     line-height: 1rem;
     color: var(--color-fg-muted);
@@ -322,7 +374,7 @@
   }
 
   .text-gradient {
-    background: linear-gradient(100deg, #ffffff 10%, var(--color-brand-ink) 55%, var(--color-cyan) 100%);
+    background: linear-gradient(100deg, var(--color-fg-strong) 10%, var(--color-brand-ink) 55%, var(--color-accent-2) 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -331,8 +383,8 @@
   /* Hero grid pattern, faded out with a radial mask. */
   .bg-grid {
     background-image:
-      linear-gradient(to right, rgb(255 255 255 / 0.045) 1px, transparent 1px),
-      linear-gradient(to bottom, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+      linear-gradient(to right, color-mix(in oklab, var(--color-ink) 4.5%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in oklab, var(--color-ink) 4.5%, transparent) 1px, transparent 1px);
     background-size: 56px 56px;
     mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%);
   }
@@ -343,6 +395,10 @@
     border-radius: 9999px;
     filter: blur(80px);
     opacity: 0.35;
+  }
+
+  [data-theme="light"] .glow {
+    opacity: 0.2;
   }
 
   .prose-body {

@@ -9,7 +9,11 @@ export const metadata: Metadata = {
 };
 
 // The CMS state lives here so it persists across admin pages but never loads
-// on the public site.
+// on the public site. The admin panel stays dark regardless of the site theme.
 export default function AdminRootLayout({ children }: { children: React.ReactNode }) {
-  return <DataProvider>{children}</DataProvider>;
+  return (
+    <div data-theme="dark" className="min-h-dvh bg-background-elevated">
+      <DataProvider>{children}</DataProvider>
+    </div>
+  );
 }

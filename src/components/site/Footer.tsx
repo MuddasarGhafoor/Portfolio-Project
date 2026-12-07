@@ -13,7 +13,7 @@ export default function Footer() {
       <div className="container-page grid gap-12 py-16 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="max-w-sm">
           <Link href="/" className="inline-flex items-center gap-2.5">
-            <span className="grid size-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-cyan text-[13px] font-semibold text-bg">
+            <span className="grid size-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-cyan text-[13px] font-semibold text-zinc-950">
               {initials(name)}
             </span>
             <span className="text-[15px] font-medium text-fg">{name}</span>

@@ -6,6 +6,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { LuArrowRight, LuMenu, LuX } from 'react-icons/lu';
+import ThemeToggle from './ThemeToggle';
 
 interface NavbarProps {
   name: string;
@@ -56,7 +57,7 @@ export default function Navbar({ name, monogram, links }: NavbarProps) {
     >
       <nav aria-label="Main" className="container-page flex h-16 items-center justify-between gap-6">
         <Link href="/" className="group flex items-center gap-2.5" aria-label={`${name} — home`}>
-          <span className="grid size-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-cyan text-[13px] font-semibold tracking-tight text-bg shadow-[0_0_24px_-6px] shadow-brand/60">
+          <span className="grid size-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-cyan text-[13px] font-semibold tracking-tight text-zinc-950 shadow-[0_0_24px_-6px] shadow-brand/60">
             {monogram}
           </span>
           <span className="text-[15px] font-medium tracking-tight text-fg">{name}</span>
@@ -71,7 +72,7 @@ export default function Navbar({ name, monogram, links }: NavbarProps) {
                   href={link.href}
                   aria-current={active ? 'page' : undefined}
                   className={`rounded-full px-3.5 py-2 text-sm transition-colors ${
-                    active ? 'bg-white/[0.07] text-fg' : 'text-fg-muted hover:text-fg'
+                    active ? 'bg-ink/[0.07] text-fg' : 'text-fg-muted hover:text-fg'
                   }`}
                 >
                   {link.name}
@@ -81,7 +82,8 @@ export default function Navbar({ name, monogram, links }: NavbarProps) {
           })}
         </ul>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1 sm:gap-2">
+          <ThemeToggle />
           <Link href="/contact" className="btn btn-primary btn-sm hidden sm:inline-flex">
             Let&apos;s talk
             <LuArrowRight className="arrow" aria-hidden />
@@ -89,7 +91,7 @@ export default function Navbar({ name, monogram, links }: NavbarProps) {
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
-            className="grid size-10 place-items-center rounded-full text-fg transition-colors hover:bg-white/[0.07] md:hidden"
+            className="grid size-10 place-items-center rounded-full text-fg transition-colors hover:bg-ink/[0.07] md:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? 'Close menu' : 'Open menu'}

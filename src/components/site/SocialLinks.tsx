@@ -56,7 +56,7 @@ export default function SocialLinks({ links, className = '', size = 'md' }: Soci
               rel="noopener noreferrer"
               aria-label={link.name}
               title={link.name}
-              className={`${box} grid place-items-center rounded-full border border-line bg-white/[0.02] text-fg-muted transition-colors hover:border-line-strong hover:bg-white/[0.06] hover:text-fg`}
+              className={`${box} grid place-items-center rounded-full border border-line bg-ink/[0.02] text-fg-muted transition-colors hover:border-line-strong hover:bg-ink/[0.06] hover:text-fg`}
             >
               <Icon size={size === 'sm' ? 14 : 16} aria-hidden />
             </a>

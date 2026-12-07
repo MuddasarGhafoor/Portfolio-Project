@@ -88,13 +88,13 @@ export default function Hero() {
           </div>
 
           {statA && (
-            <div className="card absolute -left-3 bottom-8 px-4 py-3 shadow-2xl shadow-black/40 backdrop-blur sm:-left-6 xl:-left-10">
+            <div className="card absolute -left-3 bottom-8 px-4 py-3 shadow-2xl shadow-black/40 light:shadow-black/10 backdrop-blur sm:-left-6 xl:-left-10">
               <p className="text-2xl font-semibold tracking-tight text-fg">{statA.value}+</p>
               <p className="text-xs text-fg-muted">{statA.label}</p>
             </div>
           )}
           {statB && (
-            <div className="card absolute -right-3 top-10 px-4 py-3 shadow-2xl shadow-black/40 backdrop-blur sm:-right-6 xl:-right-10">
+            <div className="card absolute -right-3 top-10 px-4 py-3 shadow-2xl shadow-black/40 light:shadow-black/10 backdrop-blur sm:-right-6 xl:-right-10">
               <p className="text-2xl font-semibold tracking-tight text-fg">{statB.value}+</p>
               <p className="text-xs text-fg-muted">{statB.label}</p>
             </div>

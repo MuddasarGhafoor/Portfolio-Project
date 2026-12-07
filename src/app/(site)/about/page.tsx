@@ -98,7 +98,7 @@ export default function AboutPage() {
             <ul className="mt-12 grid gap-4 sm:grid-cols-2">
               {about.achievements.map((a) => (
                 <li key={a.id} className="reveal card card-interactive flex gap-5 p-6 sm:p-7">
-                  <span className="grid size-11 shrink-0 place-items-center rounded-xl border border-line bg-white/[0.03] text-brand-ink">
+                  <span className="grid size-11 shrink-0 place-items-center rounded-xl border border-line bg-ink/[0.03] text-brand-ink">
                     <LuAward size={20} aria-hidden />
                   </span>
                   <div>

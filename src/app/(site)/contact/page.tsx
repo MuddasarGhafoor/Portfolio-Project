@@ -41,7 +41,7 @@ export default function ContactPage() {
               {methods.map(({ icon: Icon, label, value, href }) => {
                 const inner = (
                   <>
-                    <span className="grid size-11 shrink-0 place-items-center rounded-xl border border-line bg-white/[0.03] text-brand-ink">
+                    <span className="grid size-11 shrink-0 place-items-center rounded-xl border border-line bg-ink/[0.03] text-brand-ink">
                       <Icon size={18} aria-hidden />
                     </span>
                     <span className="min-w-0">

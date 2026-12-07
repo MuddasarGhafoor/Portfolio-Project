@@ -17,7 +17,7 @@ export default function Testimonials({ items }: { items: Testimonial[] }) {
             <figcaption className="mt-6 flex items-center gap-3">
               <span
                 aria-hidden
-                className="grid size-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-brand/40 to-cyan/30 text-sm font-medium text-fg ring-1 ring-white/10"
+                className="grid size-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-brand/40 to-cyan/30 text-sm font-medium text-fg ring-1 ring-ink/10"
               >
                 {initials(t.name)}
               </span>

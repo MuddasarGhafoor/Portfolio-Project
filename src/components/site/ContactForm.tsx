@@ -82,7 +82,7 @@ export default function ContactForm() {
 
   const fieldError = (field: Field) =>
     errors[field] ? (
-      <p id={`${field}-error`} className="mt-1.5 text-xs text-red-300">
+      <p id={`${field}-error`} className="mt-1.5 text-xs text-red-300 light:text-red-600">
         {errors[field]}
       </p>
     ) : null;
@@ -152,12 +152,12 @@ export default function ContactForm() {
       <div className="flex flex-col-reverse gap-4 pt-1 sm:flex-row sm:items-center sm:justify-between">
         <p role="status" aria-live="polite" className="min-h-5 text-sm">
           {status === 'success' && (
-            <span className="inline-flex items-center gap-2 text-emerald-300">
+            <span className="inline-flex items-center gap-2 text-emerald-300 light:text-emerald-600">
               <LuCircleCheck aria-hidden /> {message}
             </span>
           )}
           {status === 'error' && (
-            <span className="inline-flex items-center gap-2 text-red-300">
+            <span className="inline-flex items-center gap-2 text-red-300 light:text-red-600">
               <LuCircleAlert aria-hidden /> {message}
             </span>
           )}
