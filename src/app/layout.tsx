@@ -1,45 +1,70 @@
 // src/app/layout.tsx
 
-import type { Metadata } from "next";
-import { Fira_Code, Lobster } from "next/font/google";
-import "./globals.css";
-import LayoutWrapper from "@/components/main/LayoutWrapper";
-import { DataProvider } from "@/context/DataContext";
+import type { Metadata, Viewport } from 'next';
+import { Geist, Geist_Mono } from 'next/font/google';
+import './globals.css';
+import { content, displayName, siteDescription, siteName, siteTagline, siteUrl } from '@/lib/site';
 
-const firaCode = Fira_Code({ 
-  subsets: ["latin"],
+const geistSans = Geist({
+  subsets: ['latin'],
   display: 'swap',
-  weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-fira-code',
+  variable: '--font-geist-sans',
 });
 
-const lobster = Lobster({
-  subsets: ["latin"],
+const geistMono = Geist_Mono({
+  subsets: ['latin'],
   display: 'swap',
-  weight: ['400'],
-  variable: '--font-lobster',
+  variable: '--font-geist-mono',
 });
+
+const name = displayName(siteName);
 
 export const metadata: Metadata = {
-  title: "Furqan | AI/ML Developer",
-  description: "Building intelligent solutions with Artificial Intelligence and Machine Learning",
-  keywords: "AI, ML, Developer, Full Stack, Deep Learning",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: `${name} — ${siteTagline}`,
+    template: `%s · ${name}`,
+  },
+  description: siteDescription,
+  applicationName: name,
+  authors: [{ name }],
+  creator: name,
+  keywords: [
+    ...content.hero.roles,
+    ...content.about.focusAreas,
+    'Portfolio',
+  ],
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    siteName: name,
+    title: `${name} — ${siteTagline}`,
+    description: siteDescription,
+    url: '/',
+    locale: 'en_US',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: `${name} — ${siteTagline}`,
+    description: siteDescription,
+  },
+  robots: { index: true, follow: true },
+  formatDetection: { telephone: false },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = {
+  themeColor: '#09090b',
+  colorScheme: 'dark',
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${firaCode.variable} ${lobster.variable}`}>
-      <body className={`${firaCode.className} antialiased`}>
-        <DataProvider>
-          <LayoutWrapper>
-            {children}
-          </LayoutWrapper>
-        </DataProvider>
-      </body>
+    <html
+      lang="en"
+      data-scroll-behavior="smooth"
+      className={`${geistSans.variable} ${geistMono.variable}`}
+    >
+      <body>{children}</body>
     </html>
   );
 }

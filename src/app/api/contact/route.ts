@@ -10,14 +10,35 @@ const contactSchema = z.object({
   email: z.string().email('Invalid email address'),
   subject: z.string().min(3, 'Subject must be at least 3 characters'),
   message: z.string().min(10, 'Message must be at least 10 characters'),
+  // Honeypot: real visitors never see or fill this field.
+  website: z.string().optional(),
 });
+
+// Escape user input before placing it in the HTML email.
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
 
 export async function POST(request: Request) {
   try {
     // Parse and validate the request body
     const body = await request.json();
     const validatedData = contactSchema.parse(body);
-    const { name, email, subject, message } = validatedData;
+
+    // Bots fill the hidden field: pretend success and send nothing.
+    if (validatedData.website) {
+      return NextResponse.json({ success: true, message: 'Thanks! Your message has been sent.' }, { status: 200 });
+    }
+
+    const name = escapeHtml(validatedData.name.trim());
+    const email = escapeHtml(validatedData.email.trim());
+    const subject = escapeHtml(validatedData.subject.trim());
+    const message = escapeHtml(validatedData.message.trim());
 
     // Create transporter with Gmail
     const transporter = nodemailer.createTransport({
@@ -32,7 +53,8 @@ export async function POST(request: Request) {
     const mailOptions = {
       from: process.env.EMAIL_USER,
       to: process.env.EMAIL_USER,
-      subject: `New Contact Form Message: ${subject}`,
+      replyTo: validatedData.email.trim(),
+      subject: `New Contact Form Message: ${validatedData.subject.trim()}`,
       html: `
         <!DOCTYPE html>
         <html>
@@ -81,10 +103,10 @@ export async function POST(request: Request) {
       text: `
         New Contact Form Message:
         
-        Name: ${name}
-        Email: ${email}
-        Subject: ${subject}
-        Message: ${message}
+        Name: ${validatedData.name}
+        Email: ${validatedData.email}
+        Subject: ${validatedData.subject}
+        Message: ${validatedData.message}
       `,
     };
 
