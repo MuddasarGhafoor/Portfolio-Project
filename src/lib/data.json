@@ -1,0 +1,616 @@
+{
+  "hero": {
+    "name": "FURQAN ARSHAD",
+    "roles": [
+      "AI Engineer",
+      "ML Expert",
+      "Full Stack Developer",
+      "Tech Visionary"
+    ],
+    "intro": "Building intelligent solutions with Artificial Intelligence and Machine Learning",
+    "primaryCta": {
+      "text": "View Projects",
+      "link": "/projects"
+    },
+    "secondaryCta": {
+      "text": "Contact Me",
+      "link": "/contact"
+    },
+    "profileImage": "/pic.png"
+  },
+  "socialLinks": [
+    {
+      "id": 1,
+      "name": "LinkedIn",
+      "url": "https://linkedin.com"
+    },
+    {
+      "id": 2,
+      "name": "GitHub",
+      "url": "https://github.com"
+    },
+    {
+      "id": 3,
+      "name": "Twitter",
+      "url": "https://twitter.com"
+    },
+    {
+      "id": 4,
+      "name": "Instagram",
+      "url": "https://instagram.com"
+    },
+    {
+      "id": 5,
+      "name": "Facebook",
+      "url": "https://facebook.com"
+    }
+  ],
+  "about": {
+    "title": "About Me",
+    "subtitle": "Passionate about building intelligent solutions that make a difference",
+    "paragraphs": [
+      "I am a passionate AI Engineer and Full Stack Developer with expertise in building intelligent solutions that bridge the gap between cutting-edge technology and real-world applications. With a strong foundation in machine learning, deep learning, and software development, I create systems that learn, adapt, and drive meaningful impact.",
+      "My journey in tech started with a curiosity for how machines can mimic human intelligence. Over the years, I've worked on diverse projects ranging from NLP models and computer vision systems to scalable web applications and cloud infrastructure. I believe in continuous learning and staying at the forefront of technological advancements."
+    ],
+    "focusAreas": [
+      "Artificial Intelligence & Machine Learning",
+      "Deep Learning & Neural Networks",
+      "Natural Language Processing",
+      "Computer Vision",
+      "Full Stack Web Development",
+      "Cloud Architecture & DevOps"
+    ],
+    "achievements": [
+      {
+        "id": 1,
+        "name": "Published Research",
+        "description": "Published research papers on transformer architectures and NLP models in international conferences."
+      },
+      {
+        "id": 2,
+        "name": "AI Solution of the Year",
+        "description": "Received recognition for developing an AI solution that transformed business operations for a major enterprise client."
+      },
+      {
+        "id": 3,
+        "name": "Open Source Contributor",
+        "description": "Actively contributed to open-source ML libraries and tools, helping the developer community grow."
+      },
+      {
+        "id": 4,
+        "name": "Hackathon Winner",
+        "description": "Won multiple hackathons for innovative AI and full-stack solutions addressing real-world problems."
+      }
+    ]
+  },
+  "stats": [
+    {
+      "id": 1,
+      "icon": "FaBriefcase",
+      "label": "Years Experience",
+      "value": 5
+    },
+    {
+      "id": 2,
+      "icon": "FaProjectDiagram",
+      "label": "Projects Completed",
+      "value": 50
+    },
+    {
+      "id": 3,
+      "icon": "FaUsers",
+      "label": "Happy Clients",
+      "value": 35
+    },
+    {
+      "id": 4,
+      "icon": "FaCode",
+      "label": "Technologies",
+      "value": 15
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "title": "AI & Machine Learning Solutions",
+      "description": "Building intelligent systems that learn, adapt, and make decisions. From predictive models to neural networks, I create AI solutions that drive business growth and innovation.",
+      "techStack": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "OpenCV",
+        "NLP"
+      ],
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Full Stack Development",
+      "description": "End-to-end web application development with modern frameworks, ensuring scalable, performant, and user-friendly experiences across all devices.",
+      "techStack": [
+        "Next.js",
+        "React",
+        "Node.js",
+        "TypeScript",
+        "Tailwind",
+        "GraphQL"
+      ],
+      "featured": false
+    },
+    {
+      "id": 3,
+      "title": "Cloud & DevOps",
+      "description": "Designing and implementing cloud infrastructure with CI/CD pipelines, containerization, and monitoring for reliable and scalable deployments.",
+      "techStack": [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "GitHub Actions",
+        "Linux"
+      ],
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "Data Engineering",
+      "description": "Building robust data pipelines, warehouses, and ETL processes to transform raw data into actionable insights for data-driven decision making.",
+      "techStack": [
+        "Python",
+        "SQL",
+        "Airflow",
+        "Spark",
+        "Kafka",
+        "BigQuery"
+      ],
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "UI/UX Design",
+      "description": "Creating intuitive, accessible, and visually stunning user interfaces that enhance user experience and drive engagement.",
+      "techStack": [
+        "Figma",
+        "Adobe XD",
+        "Sketch",
+        "Tailwind",
+        "Framer",
+        "Prototyping"
+      ],
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "Mobile App Development",
+      "description": "Building cross-platform mobile applications with React Native, delivering native-like experiences for both iOS and Android platforms.",
+      "techStack": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Redux",
+        "Firebase",
+        "iOS/Android"
+      ],
+      "featured": false
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Sarah Johnson",
+      "role": "CTO, Tech Innovations Inc.",
+      "line": "Furqan delivered an exceptional AI solution that transformed our business operations. His expertise in machine learning and deep learning is truly remarkable."
+    },
+    {
+      "id": 2,
+      "name": "Michael Chen",
+      "role": "Product Manager, Digital Solutions",
+      "line": "Working with Furqan was a game-changer for our platform. He built a scalable full-stack application that exceeded all our expectations."
+    },
+    {
+      "id": 3,
+      "name": "Emily Rodriguez",
+      "role": "Lead Data Scientist, AI Research Labs",
+      "line": "Furqan's contributions to our NLP projects were invaluable. His ability to solve complex problems with elegant solutions is outstanding."
+    },
+    {
+      "id": 4,
+      "name": "David Kim",
+      "role": "Founder, Startup Ventures",
+      "line": "Furqan is a true tech visionary. He helped us architect our cloud infrastructure and AI pipeline from scratch. Highly recommended!"
+    },
+    {
+      "id": 5,
+      "name": "Lisa Thompson",
+      "role": "Engineering Manager, Cloud Systems",
+      "line": "The DevOps and cloud solutions Furqan implemented for us reduced our deployment time by 70%. His technical depth is impressive."
+    },
+    {
+      "id": 6,
+      "name": "James Wilson",
+      "role": "CEO, Mobile Innovations",
+      "line": "Furqan developed a cross-platform mobile app for us that was both beautiful and performant. His full-stack skills are top-notch."
+    }
+  ],
+  "journey": {
+    "experience": [
+      {
+        "id": 1,
+        "title": "Senior AI Engineer",
+        "institute": "Tech Innovations Inc.",
+        "date": "2022 - Present"
+      },
+      {
+        "id": 2,
+        "title": "Full Stack Developer",
+        "institute": "Digital Solutions Pvt. Ltd.",
+        "date": "2020 - 2022"
+      },
+      {
+        "id": 3,
+        "title": "Machine Learning Intern",
+        "institute": "AI Research Labs",
+        "date": "2019 - 2020"
+      }
+    ],
+    "education": [
+      {
+        "id": 1,
+        "title": "MS in Artificial Intelligence",
+        "institute": "Stanford University",
+        "date": "2020 - 2022"
+      },
+      {
+        "id": 2,
+        "title": "BS in Computer Science",
+        "institute": "MIT",
+        "date": "2016 - 2020"
+      },
+      {
+        "id": 3,
+        "title": "Certification in Cloud Computing",
+        "institute": "AWS Academy",
+        "date": "2021"
+      }
+    ]
+  },
+  "contact": {
+    "email": "furqan@example.com",
+    "phone": "+92 300 1234567",
+    "address": "Lahore, Pakistan",
+    "responseTime": "Response within 24 hours"
+  },
+  "faqs": [
+    {
+      "id": 1,
+      "question": "What's your typical project timeline?",
+      "answer": "Project timelines vary based on complexity and scope. A simple website might take 2-4 weeks, while complex AI/ML solutions can take 2-6 months. I provide detailed timelines during initial consultation."
+    },
+    {
+      "id": 2,
+      "question": "Do you offer free consultations?",
+      "answer": "Yes, I offer a free 30-minute initial consultation to understand your project requirements, discuss potential solutions, and see if we're a good fit to work together."
+    },
+    {
+      "id": 3,
+      "question": "What's your preferred way of communication?",
+      "answer": "I'm flexible with communication channels. I typically use email for formal documentation, Slack/Discord for quick updates, and video calls for detailed discussions. I adapt to your preferred method."
+    },
+    {
+      "id": 4,
+      "question": "What technologies do you specialize in?",
+      "answer": "I specialize in AI/ML (Python, TensorFlow, PyTorch), Full Stack Development (Next.js, React, Node.js), Cloud & DevOps (AWS, Docker, Kubernetes), and Data Engineering (Spark, Airflow, BigQuery)."
+    },
+    {
+      "id": 5,
+      "question": "Do you provide ongoing maintenance and support?",
+      "answer": "Absolutely! I offer ongoing maintenance, updates, and support packages for all projects. This includes bug fixes, security updates, performance optimization, and feature enhancements."
+    },
+    {
+      "id": 6,
+      "question": "How do you handle project confidentiality?",
+      "answer": "I take confidentiality seriously. I'm happy to sign NDAs and can work with your existing security protocols. All project data and code remain strictly confidential."
+    }
+  ],
+  "footer": {
+    "brand": {
+      "name": "Furqan Arshad",
+      "tagline": "AI Engineer & Full Stack Developer",
+      "description": "Building intelligent solutions with Artificial Intelligence and Machine Learning. Specializing in AI/ML, Full Stack Development, and Cloud Architecture."
+    },
+    "copyright": {
+      "year": 2026,
+      "name": "Furqan Arshad",
+      "text": "All Rights Reserved"
+    }
+  },
+  "projects": [
+    {
+      "id": 1,
+      "order": 1,
+      "slug": "ai-healthcare-diagnostics",
+      "title": "AI-Powered Healthcare Diagnostics",
+      "category": "AI/ML",
+      "year": "2024",
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&h=600&fit=crop",
+      "description": "Revolutionary AI system that detects diseases from medical imaging with 98% accuracy.",
+      "fullDescription": "An end-to-end deep learning solution that analyzes medical images (X-rays, CT scans, MRIs) to detect early signs of diseases including pneumonia, tumors, and fractures. The system uses ensemble learning with multiple CNN architectures and provides real-time diagnostic assistance to healthcare professionals.",
+      "problem": "Medical professionals face challenges in accurately detecting diseases from medical imaging due to subtle patterns that are difficult to spot with the naked eye. Manual diagnosis is time-consuming, prone to human error, and requires extensive expertise. There's a critical need for AI assistance to improve diagnostic accuracy and speed, especially in underserved areas with limited access to specialists.",
+      "solution": "A hybrid AI system combining multiple deep learning models (ResNet152, DenseNet201, and EfficientNet) with ensemble voting mechanisms. The solution includes a Flask-based API for inference, a React dashboard for visualization, and a HIPAA-compliant data pipeline. The system achieved 98.2% accuracy on validation sets and reduces diagnosis time from 30 minutes to under 2 seconds.",
+      "techStack": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Flask",
+        "React",
+        "Docker",
+        "AWS",
+        "PostgreSQL"
+      ],
+      "metrics": [
+        {
+          "label": "Accuracy",
+          "value": "98.2%"
+        },
+        {
+          "label": "Inference Time",
+          "value": "< 2s"
+        },
+        {
+          "label": "Models Used",
+          "value": "3"
+        },
+        {
+          "label": "Patients Served",
+          "value": "5,000+"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=600&fit=crop"
+      ],
+      "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "githubUrl": "https://github.com/furqan-ai/healthcare-diagnostics",
+      "demoUrl": "https://healthcare-diagnostics.demo.com"
+    },
+    {
+      "id": 2,
+      "order": 2,
+      "slug": "ecommerce-recommendation-engine",
+      "title": "E-Commerce Recommendation Engine",
+      "category": "AI/ML",
+      "year": "2023",
+      "image": "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=600&fit=crop",
+      "description": "Personalized product recommendation system using collaborative filtering and NLP.",
+      "fullDescription": "A sophisticated recommendation engine that combines collaborative filtering, content-based filtering, and NLP techniques to deliver hyper-personalized product recommendations to e-commerce users. The system processes user behavior, product descriptions, and reviews to suggest relevant products in real-time.",
+      "problem": "E-commerce platforms struggle with product discovery and user engagement. Users often face decision paralysis with thousands of products, leading to abandoned carts and lost sales. Traditional recommendation systems fail to capture nuanced user preferences and real-time behavior patterns.",
+      "solution": "A hybrid recommendation system using matrix factorization (SVD), neural collaborative filtering, and BERT-based NLP for product descriptions. The system processes 10M+ user interactions daily and delivers personalized recommendations through a FastAPI microservice with Redis caching for sub-100ms response times.",
+      "techStack": [
+        "Python",
+        "PyTorch",
+        "FastAPI",
+        "Redis",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes",
+        "Elasticsearch"
+      ],
+      "metrics": [
+        {
+          "label": "Click-Through Rate",
+          "value": "+45%"
+        },
+        {
+          "label": "Revenue Lift",
+          "value": "+32%"
+        },
+        {
+          "label": "Response Time",
+          "value": "85ms"
+        },
+        {
+          "label": "Daily Users",
+          "value": "100K+"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=600&fit=crop"
+      ],
+      "githubUrl": "https://github.com/furqan-ai/recommendation-engine",
+      "demoUrl": "https://recommendation-engine.demo.com"
+    },
+    {
+      "id": 3,
+      "order": 3,
+      "slug": "sentiment-analysis-dashboard",
+      "title": "Real-Time Sentiment Analysis Dashboard",
+      "category": "AI/ML",
+      "year": "2024",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+      "description": "Live social media sentiment monitoring with interactive visualizations.",
+      "fullDescription": "A real-time sentiment analysis platform that monitors social media feeds, news articles, and customer feedback. The system uses transformer-based models to perform multi-lingual sentiment analysis and provides an interactive dashboard for business intelligence and brand monitoring.",
+      "problem": "Businesses need real-time insights into customer sentiment across multiple platforms. Manual monitoring is impossible at scale, and existing tools either lack accuracy or are too expensive. Companies need affordable, accurate, and real-time sentiment analysis to make data-driven decisions.",
+      "solution": "A distributed system using Apache Kafka for stream processing, BERT-based models for sentiment analysis, and a React dashboard with D3.js visualizations. The system processes 50K+ social media posts per minute and provides insights in 7 languages with 92% accuracy.",
+      "techStack": [
+        "Python",
+        "BERT",
+        "Apache Kafka",
+        "Spark",
+        "React",
+        "D3.js",
+        "Node.js",
+        "MongoDB"
+      ],
+      "metrics": [
+        {
+          "label": "Accuracy",
+          "value": "92%"
+        },
+        {
+          "label": "Languages",
+          "value": "7"
+        },
+        {
+          "label": "Processing Rate",
+          "value": "50K/min"
+        },
+        {
+          "label": "Platforms",
+          "value": "5+"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop"
+      ],
+      "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "githubUrl": "https://github.com/furqan-ai/sentiment-dashboard",
+      "demoUrl": "https://sentiment-dashboard.demo.com"
+    },
+    {
+      "id": 4,
+      "order": 4,
+      "slug": "smart-city-traffic-management",
+      "title": "Smart City Traffic Management System",
+      "category": "Cloud & DevOps",
+      "year": "2023",
+      "image": "https://images.unsplash.com/photo-1522836924445-4478bdeb860c?w=800&h=600&fit=crop",
+      "description": "AI-driven traffic optimization using computer vision and IoT sensors.",
+      "fullDescription": "A comprehensive smart city solution that uses computer vision from traffic cameras and IoT sensor data to optimize traffic flow, reduce congestion, and improve urban mobility. The system employs real-time object detection and predictive analytics for adaptive traffic signal control.",
+      "problem": "Urban traffic congestion costs cities billions annually and causes significant environmental impact. Traditional traffic management systems are reactive and inefficient. Cities need intelligent, data-driven solutions that can adapt to real-time conditions and predict traffic patterns.",
+      "solution": "An end-to-end solution combining YOLOv8 for vehicle detection, LSTM networks for traffic prediction, and AWS IoT Core for sensor data management. The system controls 200+ traffic signals in real-time, reducing average commute times by 28% and emissions by 35%.",
+      "techStack": [
+        "Python",
+        "OpenCV",
+        "YOLOv8",
+        "AWS IoT Core",
+        "Lambda",
+        "DynamoDB",
+        "React",
+        "Node.js"
+      ],
+      "metrics": [
+        {
+          "label": "Commute Time Reduction",
+          "value": "28%"
+        },
+        {
+          "label": "Emission Reduction",
+          "value": "35%"
+        },
+        {
+          "label": "Signals Controlled",
+          "value": "200+"
+        },
+        {
+          "label": "Real-Time Accuracy",
+          "value": "94%"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1522836924445-4478bdeb860c?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?w=800&h=600&fit=crop"
+      ],
+      "githubUrl": "https://github.com/furqan-ai/traffic-management",
+      "demoUrl": "https://traffic-management.demo.com"
+    },
+    {
+      "id": 5,
+      "order": 5,
+      "slug": "fraud-detection-system",
+      "title": "Fintech Fraud Detection System",
+      "category": "AI/ML",
+      "year": "2024",
+      "image": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=600&fit=crop",
+      "description": "Real-time fraud detection using graph neural networks and anomaly detection.",
+      "fullDescription": "A cutting-edge fraud detection system that uses graph neural networks and unsupervised anomaly detection to identify fraudulent transactions in real-time. The system analyzes transaction patterns, user behavior, and network relationships to flag suspicious activities before they complete.",
+      "problem": "Financial institutions lose billions annually to fraud. Traditional rule-based systems generate too many false positives, frustrating legitimate customers while missing sophisticated fraud patterns. Banks need AI systems that can detect emerging fraud patterns in real-time with high precision.",
+      "solution": "A multi-layered detection system using Graph Neural Networks (GNNs) for transaction network analysis, Isolation Forest for anomaly detection, and XGBoost for transaction scoring. The system runs on Kubernetes with 99.9% uptime and processes 5M+ transactions daily.",
+      "techStack": [
+        "Python",
+        "PyTorch Geometric",
+        "XGBoost",
+        "Scikit-learn",
+        "FastAPI",
+        "Kubernetes",
+        "Redis",
+        "PostgreSQL"
+      ],
+      "metrics": [
+        {
+          "label": "Detection Rate",
+          "value": "99.7%"
+        },
+        {
+          "label": "False Positive Rate",
+          "value": "0.05%"
+        },
+        {
+          "label": "Processing Time",
+          "value": "50ms"
+        },
+        {
+          "label": "Daily Transactions",
+          "value": "5M+"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop"
+      ],
+      "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+      "githubUrl": "https://github.com/furqan-ai/fraud-detection",
+      "demoUrl": "https://fraud-detection.demo.com"
+    },
+    {
+      "id": 6,
+      "order": 6,
+      "slug": "mobile-banking-app",
+      "title": "Cross-Platform Mobile Banking App",
+      "category": "Mobile",
+      "year": "2023",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop",
+      "description": "Secure and feature-rich mobile banking application for iOS and Android.",
+      "fullDescription": "A comprehensive mobile banking application built with React Native that offers secure account management, real-time transactions, biometric authentication, and AI-powered financial insights. The app serves 200K+ active users with 99.9% reliability.",
+      "problem": "Traditional banking apps are often slow, difficult to navigate, and lack modern features. Users want seamless experiences with advanced security, instant notifications, and personalized financial insights. Banks need apps that increase engagement and customer satisfaction.",
+      "solution": "A React Native application with Redux for state management, biometric authentication (Face ID/Touch ID), and real-time transaction synchronization. The app uses GraphQL for efficient data fetching, Firebase for push notifications, and integrates with banking APIs for core functionality.",
+      "techStack": [
+        "React Native",
+        "Redux",
+        "GraphQL",
+        "Firebase",
+        "Node.js",
+        "PostgreSQL",
+        "AWS",
+        "Docker"
+      ],
+      "metrics": [
+        {
+          "label": "Active Users",
+          "value": "200K+"
+        },
+        {
+          "label": "Uptime",
+          "value": "99.9%"
+        },
+        {
+          "label": "App Store Rating",
+          "value": "4.8★"
+        },
+        {
+          "label": "Daily Transactions",
+          "value": "50K+"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop",
+        "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=600&fit=crop"
+      ],
+      "githubUrl": "https://github.com/furqan-ai/mobile-banking",
+      "demoUrl": "https://mobile-banking.demo.com"
+    }
+  ]
+}

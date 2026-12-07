@@ -1,0 +1,425 @@
+/* src/app/globals.css */
+
+@import "tailwindcss";
+
+/* ──────────────────────────────────────────────
+   THEME
+────────────────────────────────────────────── */
+@theme {
+
+  /* ===========================
+     CORE BACKGROUNDS
+  =========================== */
+
+  --color-background: #04052E;
+  --color-background-soft: #0A0A1A;
+  --color-background-surface: #0D0D1F;
+  --color-background-elevated: #0A0A0A;
+  --color-background-card: #161633;
+  --color-background-card-hover: #1A1A3D;
+
+  /* ===========================
+     PRIMARY BRAND
+  =========================== */
+
+  --color-primary: #7209B7;
+  --color-primary-hover: #8B1ED4;
+  --color-primary-light: #A54AF2;
+
+  /* ===========================
+     SECONDARY BRAND
+  =========================== */
+
+  --color-secondary: #3A0CA3;
+  --color-secondary-hover: #5530C0;
+  --color-secondary-light: #6D58D8;
+
+  /* ===========================
+     ACCENTS
+  =========================== */
+
+  --color-accent: #F72585;
+  --color-accent-hover: #FF4D9C;
+
+  --color-info: #4361EE;
+  --color-info-hover: #5D79F5;
+
+  --color-cyan: #4CC9F0;
+  --color-cyan-hover: #74D7F5;
+
+  /* ===========================
+     LIGHT COLORS
+  =========================== */
+
+  --color-white: #FFFFFF;
+  --color-light: #EFD9CE;
+  --color-light-soft: #F7EEE8;
+
+  --color-mint: #C2F8CB;
+
+  /* ===========================
+     TYPOGRAPHY
+  =========================== */
+
+  --color-heading: #FFFFFF;
+  --color-text: #EFD9CE;
+  --color-text-soft: #DCC8BE;
+  --color-muted: #B6B2C8;
+  --color-disabled: #73768F;
+
+  /* ===========================
+     BORDERS
+  =========================== */
+
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-light: rgba(255, 255, 255, 0.16);
+  --color-border-strong: rgba(76, 201, 240, 0.35);
+
+  /* ===========================
+     STATUS
+  =========================== */
+
+  --color-success: #C2F8CB;
+  --color-danger: #F72585;
+  --color-warning: #FFD166;
+  --color-info-status: #4CC9F0;
+
+  /* ===========================
+     GLASS
+  =========================== */
+
+  --color-glass: rgba(20, 22, 78, .55);
+  --color-glass-heavy: rgba(4, 5, 46, .75);
+  --color-glass-border: rgba(255, 255, 255, .08);
+
+  /* ===========================
+     SHADOW COLORS
+  =========================== */
+
+  --shadow-primary: rgba(114, 9, 183, .35);
+  --shadow-secondary: rgba(58, 12, 163, .30);
+  --shadow-accent: rgba(247, 37, 133, .30);
+  --shadow-blue: rgba(67, 97, 238, .30);
+  --shadow-cyan: rgba(76, 201, 240, .30);
+
+  /* ===========================
+     FONT
+  =========================== */
+
+  --font-fira-code: "Fira Code", monospace;
+}
+
+/* ──────────────────────────────────────────────
+   BASE
+────────────────────────────────────────────── */
+
+@layer base {
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-fira-code);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-heading);
+    font-weight: 700;
+    letter-spacing: -.03em;
+  }
+
+  ::selection {
+    background: var(--color-primary);
+    color: white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-background);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom,
+        #7209B7,
+        #4361EE,
+        #4CC9F0);
+    border-radius: 999px;
+  }
+
+}
+
+/* ──────────────────────────────────────────────
+   UTILITIES
+────────────────────────────────────────────── */
+
+@layer utilities {
+
+  /* ===========================
+     TEXT GRADIENTS
+  =========================== */
+
+  .text-gradient-primary {
+    background: linear-gradient(135deg, #7209B7, #F72585);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-purple {
+    background: linear-gradient(135deg, #7209B7, #3A0CA3);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-blue {
+    background: linear-gradient(135deg, #4361EE, #4CC9F0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-cyber {
+    background: linear-gradient(135deg,
+        #7209B7,
+        #4361EE,
+        #4CC9F0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-neon {
+    background: linear-gradient(135deg,
+        #F72585,
+        #7209B7,
+        #4361EE);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-light {
+    background: linear-gradient(135deg,
+        #FFFFFF,
+        #EFD9CE,
+        #C2F8CB);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* ===========================
+     BACKGROUND GRADIENTS
+  =========================== */
+
+  .bg-gradient-dark {
+    background:
+      linear-gradient(135deg,
+        #04052E,
+        #14164E,
+        #222572);
+  }
+
+  .bg-gradient-primary {
+    background:
+      linear-gradient(135deg,
+        #7209B7,
+        #3A0CA3);
+  }
+
+  .bg-gradient-accent {
+    background:
+      linear-gradient(135deg,
+        #F72585,
+        #7209B7);
+  }
+
+  .bg-gradient-ocean {
+    background:
+      linear-gradient(135deg,
+        #4361EE,
+        #4CC9F0);
+  }
+
+  .bg-gradient-space {
+    background:
+      linear-gradient(135deg,
+        #04052E,
+        #3A0CA3,
+        #7209B7);
+  }
+
+  .bg-gradient-cyber {
+    background:
+      linear-gradient(135deg,
+        #7209B7,
+        #4361EE,
+        #4CC9F0);
+  }
+
+  .bg-gradient-neon {
+    background:
+      linear-gradient(135deg,
+        #F72585,
+        #7209B7,
+        #4361EE);
+  }
+
+  .bg-gradient-sunset {
+    background:
+      linear-gradient(135deg,
+        #F72585,
+        #7209B7,
+        #EFD9CE);
+  }
+
+  .bg-gradient-mint {
+    background:
+      linear-gradient(135deg,
+        #C2F8CB,
+        #4CC9F0);
+  }
+
+  .bg-gradient-light {
+    background:
+      linear-gradient(135deg,
+        #FFFFFF,
+        #EFD9CE);
+  }
+
+  .bg-gradient-radial {
+    background:
+      radial-gradient(circle at top,
+        rgba(76, 201, 240, .15),
+        rgba(114, 9, 183, .15),
+        transparent 70%);
+  }
+
+  /* ===========================
+     GLASS
+  =========================== */
+
+  .glass {
+    background: var(--color-glass);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid var(--color-glass-border);
+  }
+
+  .glass-heavy {
+    background: var(--color-glass-heavy);
+    backdrop-filter: blur(32px);
+    border: 1px solid rgba(255, 255, 255, .1);
+  }
+
+  .glass-card {
+    background: linear-gradient(180deg,
+        rgba(255, 255, 255, .05),
+        rgba(255, 255, 255, .02));
+    backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, .08);
+    transition: .35s ease;
+  }
+
+  .glass-card:hover {
+    border-color: #4CC9F0;
+    transform: translateY(-4px);
+    box-shadow:
+      0 15px 40px rgba(76, 201, 240, .12);
+  }
+
+  /* ===========================
+     SHADOWS
+  =========================== */
+
+  .shadow-primary {
+    box-shadow: 0 0 40px var(--shadow-primary);
+  }
+
+  .shadow-secondary {
+    box-shadow: 0 0 40px var(--shadow-secondary);
+  }
+
+  .shadow-accent {
+    box-shadow: 0 0 40px var(--shadow-accent);
+  }
+
+  .shadow-blue {
+    box-shadow: 0 0 40px var(--shadow-blue);
+  }
+
+  .shadow-cyan {
+    box-shadow: 0 0 40px var(--shadow-cyan);
+  }
+
+  .shadow-glow {
+    box-shadow:
+      0 0 15px rgba(114, 9, 183, .25),
+      0 0 40px rgba(67, 97, 238, .18),
+      0 0 80px rgba(76, 201, 240, .12);
+  }
+
+  /* ===========================
+     BORDERS
+  =========================== */
+
+  .border-gradient {
+    border: 1px solid transparent;
+    background:
+      linear-gradient(#04052E, #04052E) padding-box,
+      linear-gradient(135deg, #7209B7, #4361EE, #4CC9F0) border-box;
+  }
+
+  /* ===========================
+     ANIMATIONS
+  =========================== */
+
+  @keyframes float-slow {
+
+    0%,
+    100% {
+      transform: translate(0, 0);
+    }
+
+    25% {
+      transform: translate(3px, -3px);
+    }
+
+    50% {
+      transform: translate(-2px, 4px);
+    }
+
+    75% {
+      transform: translate(4px, -2px);
+    }
+
+  }
+
+  .animate-float-slow {
+    animation: float-slow 4s ease-in-out infinite;
+  }
+
+  .transform-style-preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+}
