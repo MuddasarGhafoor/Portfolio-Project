@@ -13,6 +13,7 @@ A fast, fully static developer portfolio built with Next.js 16, React 19 and Tai
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-8b7cff)](LICENSE)
 
 </div>
 
@@ -177,7 +178,7 @@ The name, projects, testimonials and contact details on the site are dummy conte
 
 ## License
 
-This repository doesn't include a license yet, so all rights are reserved by default.
+Released under the [MIT License](LICENSE). © 2026 Muddasar Ali Ghafoor.
 
 ---
 
