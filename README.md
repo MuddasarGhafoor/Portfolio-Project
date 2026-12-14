@@ -167,14 +167,15 @@ To use images hosted on another site, allow its host in `images.remotePatterns` 
 The live version runs on Vercel, but any host that runs Next.js works:
 
 1. Import the repository into [Vercel](https://vercel.com/new). No extra configuration is needed.
-2. Add a `NEXT_PUBLIC_SITE_URL` environment variable with your domain (for example `https://your-domain.com`). It's used for canonical URLs, the sitemap and social cards.
-3. Deploy.
+2. Deploy.
+
+Canonical URLs, the sitemap and social cards use the site's public address. Vercel provides it automatically; on another host, or to use a different domain, set a `NEXT_PUBLIC_SITE_URL` environment variable (for example `https://your-domain.com`).
 
 To update the live site, edit the content or images, then commit and push. Vercel rebuilds the site automatically.
 
 ## Demo notice
 
-The name, projects, testimonials and contact details on the site are dummy content (the "Alex Morgan" persona) for demonstration. Replace them in `src/lib/data.json` before using the site as your own portfolio.
+The name, projects, testimonials and contact details on the site are dummy content (the "Alex Morgan" persona) for demonstration. Replace them in `src/lib/data.json` before using the site as your own portfolio. An info button in the bottom right corner of the site tells visitors the same; once everything is real, remove `<DemoNotice />` from [`src/app/(site)/layout.tsx`](<src/app/(site)/layout.tsx>).
 
 ## License
 

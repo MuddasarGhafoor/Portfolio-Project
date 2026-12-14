@@ -57,7 +57,7 @@ export default function Navbar({ name, monogram, links }: NavbarProps) {
     >
       <nav aria-label="Main" className="container-page flex h-16 items-center justify-between gap-6">
         <Link href="/" className="group flex items-center gap-2.5" aria-label={`${name} — home`}>
-          <span className="grid size-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-cyan text-[13px] font-semibold tracking-tight text-zinc-950 shadow-[0_0_24px_-6px] shadow-brand/60">
+          <span className="grid size-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-accent-2 text-[13px] font-semibold tracking-tight text-zinc-950 shadow-[0_0_24px_-6px] shadow-brand/60">
             {monogram}
           </span>
           <span className="text-[15px] font-medium tracking-tight text-fg">{name}</span>

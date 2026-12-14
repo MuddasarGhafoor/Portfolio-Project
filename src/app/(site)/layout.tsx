@@ -2,6 +2,7 @@
 
 import Navbar from '@/components/site/Navbar';
 import Footer from '@/components/site/Footer';
+import DemoNotice from '@/components/site/DemoNotice';
 import { content, displayName, initials, navLinks } from '@/lib/site';
 
 export default function SiteLayout({ children }: { children: React.ReactNode }) {
@@ -20,6 +21,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
         {children}
       </main>
       <Footer />
+      <DemoNotice />
     </>
   );
 }

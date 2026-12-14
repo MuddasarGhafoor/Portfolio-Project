@@ -13,7 +13,7 @@ export default function Footer() {
       <div className="container-page grid gap-12 py-16 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="max-w-sm">
           <Link href="/" className="inline-flex items-center gap-2.5">
-            <span className="grid size-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-cyan text-[13px] font-semibold text-zinc-950">
+            <span className="grid size-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-accent-2 text-[13px] font-semibold text-zinc-950">
               {initials(name)}
             </span>
             <span className="text-[15px] font-medium text-fg">{name}</span>
@@ -55,7 +55,8 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-line">
-        <div className="container-page flex flex-col gap-2 py-6 text-xs text-fg-subtle sm:flex-row sm:items-center sm:justify-between">
+        <div className="container-page flex flex-col gap-2 py-6 text-xs text-fg-subtle sm:flex-row sm:items-center sm:justify-between sm:pr-18 xl:pr-8">
+          {/* The padding on the right keeps "Back to top" clear of the demo notice button. */}
           <p>
             © {footer.copyright.year} {footer.copyright.name}. {footer.copyright.text}.
           </p>

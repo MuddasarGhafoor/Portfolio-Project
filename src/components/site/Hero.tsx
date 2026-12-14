@@ -17,7 +17,7 @@ export default function Hero() {
     <section className="relative overflow-hidden pt-28 pb-16 sm:pt-32 md:pt-40 md:pb-24">
       <div aria-hidden className="bg-grid pointer-events-none absolute inset-0" />
       <div aria-hidden className="glow -top-48 left-[10%] h-96 w-[40rem] bg-brand/50" />
-      <div aria-hidden className="glow top-40 -right-40 h-80 w-[28rem] bg-cyan/30" />
+      <div aria-hidden className="glow top-40 -right-40 h-80 w-[28rem] bg-accent-2/30" />
 
       <div className="container-page relative grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-10">
         <div className="text-center lg:text-left">
@@ -69,7 +69,7 @@ export default function Hero() {
         <div className="relative mx-auto w-full max-w-[22rem] animate-fade-in sm:max-w-sm lg:max-w-none">
           <div
             aria-hidden
-            className="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-tr from-brand/30 via-transparent to-cyan/25 blur-2xl"
+            className="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-tr from-brand/30 via-transparent to-accent-2/25 blur-2xl"
           />
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-line bg-surface">
             <div

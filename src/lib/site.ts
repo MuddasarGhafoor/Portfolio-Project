@@ -10,7 +10,12 @@ import type { FullData, Project } from '@/types';
 // Typed so a missing or misspelled field in data.json fails the build.
 export const content: FullData = rawData;
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/$/, '');
+// The public address, used for canonical URLs, the sitemap and social cards. On Vercel it picks up
+// the production domain by itself; set NEXT_PUBLIC_SITE_URL to use another one.
+const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+export const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL || (vercelUrl ? `https://${vercelUrl}` : 'http://localhost:3000')
+).replace(/\/$/, '');
 
 export const siteName = content.footer.brand.name || content.hero.name;
 export const siteTagline = content.footer.brand.tagline;
